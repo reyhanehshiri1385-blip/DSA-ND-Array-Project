@@ -82,7 +82,7 @@ public class NDArray<T> {
             if (index < 0 || index >= dimLimit) {
                 // ایندکس نامعتبر در بعد شماره %d: مقدار ورودی %d است ولی بازه مجاز [0, %d) می‌باشد.یعنی
                 throw new IndexOutOfBoundsException(
-                        String.format("invalid index in dimension %d: the value is %d but valid values are in [0,%d].",
+                        String.format("invalid index in dimension %d: the value is %d but valid values are in [0,%d).",
                                 i, index, dimLimit)
                 );
             }
